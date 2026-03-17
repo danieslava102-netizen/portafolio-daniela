@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>daniela - Portafolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">daniela</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#fotografia">Fotografía</a></li>
+            <li><a href="#packaging">Packaging</a></li>
+            <li><a href="#editorial">Editorial</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <!-- CAMBIAR IMAGEN DE PORTADA AQUÍ -->
+        <div class="hero-bg" style="background-image: url('images/bosquemagico.jpg');"></div>
+        <div class="hero-overlay"></div>
+        <div id="particles-js" class="particles-container"></div>
+        
+        <div class="hero-content fade-in">
+            <!-- CAMBIAR TÍTULO PRINCIPAL AQUÍ -->
+            <h1>MYSTWOOD DESIGN</h1>
+            <h2>By Daniela Eslava</h2>
+            <!-- CAMBIAR TEXTO DE PORTADA AQUÍ -->
+            <p>Diseño desde la intuición, creando universos visuales donde cada detalle tiene intención.Este es mi espacio para transformar ideas en experiencias que se sienten, se recuerdan y conectan.</p>
+        </div>
+        <a href="#categorias" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <section id="categorias" class="categories">
+        <div class="circles-container">
+            <a href="#fotografia" class="circle-item fade-in">
+                <!-- CAMBIAR IMAGEN DEL CÍRCULO DE FOTOGRAFÍA AQUÍ -->
+                <div class="circle" style="background-image: url('images/pollo.jpeg');"></div>
+                <h3>Fotografía</h3>
+            </a>
+            <a href="#packaging" class="circle-item fade-in">
+                <!-- CAMBIAR IMAGEN DEL CÍRCULO DE PACKAGING AQUÍ -->
+                <div class="circle" style="background-image: url('images/lata.jpeg');"></div>
+                <h3>Packaging</h3>
+            </a>
+            <a href="#editorial" class="circle-item fade-in">
+                <!-- CAMBIAR IMAGEN DEL CÍRCULO DE EDITORIAL AQUÍ -->
+                <div class="circle" style="background-image: url('images/editorial.jpeg');"></div>
+                <h3>Editorial</h3>
+            </a>
+            <a href="#sobre-mi" class="circle-item fade-in">
+                <!-- CAMBIAR IMAGEN DEL CÍRCULO DE SOBRE MÍ AQUÍ -->
+                <div class="circle" style="background-image: url('images/dani.jpeg');"></div>
+                <h3>Sobre mí</h3>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOTOGRAFÍA -->
+    <section id="fotografia" class="projects">
+        <div class="section-content fade-in">
+            <h2>Fotografía</h2>
+            <!-- CAMBIAR DESCRIPCIÓN DE FOTOGRAFÍA AQUÍ -->
+            <p class="subtitle">Descubro historias a través de la luz, las texturas y los pequeños detalles. 
+Mi enfoque en fotografía busca capturar atmósferas que transmitan emoción, 
+mezclando lo natural con lo conceptual para crear imágenes que se sientan 
+vivas, delicadas y con identidad propia.</p>
+            
+            <div class="projects-grid">
+                <!-- CAMBIAR IMÁGENES DE FOTOGRAFÍA AQUÍ -->
+                <div class="project-card" style="background-image: url('images/noche.jpeg');">
+                    <div class="project-overlay">
+                        <span>Ver Fotografía</span>
+                    </div>
+                </div>
+                <div class="project-card" style="background-image: url('images/naturaleza.jpeg');">
+                    <div class="project-overlay">
+                        <span>Ver Fotografía</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PACKAGING -->
+    <section id="packaging" class="projects alt-bg">
+        <div class="section-content fade-in">
+            <h2>Packaging</h2>
+            <!-- CAMBIAR DESCRIPCIÓN DE PACKAGING AQUÍ -->
+            <p class="subtitle">Diseño empaques que no solo contienen un producto, sino que cuentan una historia. 
+Me enfoco en crear experiencias visuales que conecten con las personas desde el 
+primer vistazo, combinando estética, funcionalidad y concepto para lograr piezas 
+atractivas, memorables y coherentes con la marca.</p>
+            
+            <div class="projects-grid">
+                <!-- CAMBIAR IMÁGENES DE PACKAGING AQUÍ -->
+                <div class="project-card" style="background-image: url('images/lata.jpeg');">
+                    <div class="project-overlay">
+                        <span>Ver Packaging</span>
+                    </div>
+                </div>
+                <div class="project-card" style="background-image: url('images/empaque.jpeg');">
+                    <div class="project-overlay">
+                        <span>Ver Packaging</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDITORIAL -->
+    <section id="editorial" class="projects">
+        <div class="section-content fade-in">
+            <h2>Editorial</h2>
+            <!-- CAMBIAR DESCRIPCIÓN DE EDITORIAL AQUÍ -->
+            <p class="subtitle">Exploro la composición, la tipografía y la narrativa visual para dar vida a piezas 
+editoriales que comunican de forma clara y estética. Cada diseño busca un equilibrio 
+entre contenido y forma, creando una experiencia visual armoniosa, elegante y fácil de leer.</p>
+            
+            <div class="projects-grid">
+                <!-- CAMBIAR IMÁGENES DE EDITORIAL AQUÍ -->
+                <div class="project-card" style="background-image: url('images/editorial2.jpeg');">
+                    <div class="project-overlay">
+                        <span>Ver Editorial</span>
+                    </div>
+                </div>
+                <div class="project-card" style="background-image: url('images/editorial3.jpeg');">
+                    <div class="project-overlay">
+                        <span>Ver Editorial</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre-mi" class="about">
+        <div class="about-container fade-in">
+            <div class="about-img">
+                <!-- CAMBIAR FOTO PERSONAL AQUÍ -->
+                <img src="images/dani.jpeg" alt="Daniela Eslava">
+            </div>
+            <div class="about-text">
+                <h2>Sobre mí</h2>
+                <!-- CAMBIAR TEXTO SOBRE MÍ AQUÍ -->
+                <p>Soy Daniela, diseñadora gráfica apasionada por crear universos visuales con esencia. 
+Mi estilo se inspira en la naturaleza, la fantasía y los detalles sutiles que muchas 
+veces pasan desapercibidos. Disfruto transformar ideas en conceptos visuales que 
+conectan, transmiten y dejan huella.
+
+Para mí, cada proyecto es una oportunidad de explorar, experimentar y crear algo 
+auténtico, donde la estética y la emoción se encuentren.</p>
+                <p></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact">
+        <div class="contact-card fade-in">
+            <h2>Contacto</h2>
+            <!-- CAMBIAR TEXTO DE CONTACTO AQUÍ -->
+            <p>¿Tienes una idea mágica en mente? Hablemos y hagámosla realidad. Estoy disponible para proyectos freelance y colaboraciones creativas.</p>
+            
+            <div class="contact-buttons">
+                <!-- CAMBIAR LINKS DE REDES AQUÍ -->
+                <div class="contact-buttons">
+    <a href="https://www.behance.net/danielaeslava2" target="_blank" class="btn btn-outline">
+        <i class="fab fa-behance"></i> Behance
+    </a>
+
+    <a href="https://wa.me/573217294159?text=Hola%20vi%20tu%20portafolio%20y%20quiero%20información" target="_blank" class="btn btn-outline">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 daniela. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
